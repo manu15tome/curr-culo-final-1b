@@ -1,0 +1,13 @@
+h1{text-align: center;
+  color: rgb(127, 140, 255); 
+
+    }
+
+    ul{font-size: 200%;}
+    h4{font-size: 150%;
+    text-align:center;
+    }
+h4{border-style:double;
+border-color:cornflowerblue;
+border-width: 9px;
+}
